@@ -226,7 +226,7 @@ function CertificatesGrid() {
 function AboutMeGrid() {
   const rows = [
     ["Name", "Tanmay Wagh"],
-    ["Experience", "2 Years"],
+    ["Experience", "3 Years"],
     ["Nationality", "Indian"],
     ["Freelance", "Available"],
     ["Phone", "8446250270"],

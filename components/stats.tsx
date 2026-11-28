@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { scaleIn } from "@/lib/animations"
 
 const items = [
-  { value: 2, label: "Years of experience", suffix: "" },
+  { value: 3, label: "Years of experience", suffix: "" },
   { value: 8, label: "Projects completed", suffix: "" },
   { value: 50, label: "Problems solved", suffix: "+" },
   { value: 100, label: "Code commits", suffix: "+" },

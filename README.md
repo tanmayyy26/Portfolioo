@@ -19,7 +19,7 @@ A modern, full-stack developer portfolio built with Next.js, React, and Node.js 
 
 ## 🎯 Portfolio Stats
 
-- **Years of experience**: 2
+- **Years of experience**: 3
 - **Projects completed**: 8
 - **Problems solved**: 50+
 - **Code commits**: 100+
